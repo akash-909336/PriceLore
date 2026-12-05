@@ -1,0 +1,13 @@
+name: PriceLore
+main: com.example.pricelore.PriceLore
+version: 1.0
+api-version: '26.1'
+depend: [packetevents]
+commands:
+  pricelore:
+    description: Reload prices from Essentials worth.yml
+    usage: /pricelore reload
+    permission: pricelore.admin
+permissions:
+  pricelore.admin:
+    default: op
